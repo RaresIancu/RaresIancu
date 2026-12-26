@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Rares
 
-🚀 **DevOps Engineer @ Endava**
+🚀 **DevOps Engineer @ LSEG**
 
 I'm passionate about building, automating, and scaling modern infrastructure. My main interests revolve around **cloud computing**, **infrastructure as code**, and **reliable distributed systems**.
 
